@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JoinBILCC</title>
+</head>
+<link rel="stylesheet" href="index.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css">
+<style>
+  form {
+    width: 350px;
+    margin: 0 auto; /* centers form */
+    font-family: Arial, sans-serif;
+    background-color: burlywood;
+    padding: 10px;
+  }
+
+  .form-group {
+    margin-bottom: 10px;
+  }
+
+  label {
+    display: inline-block;
+    width: 120px; /* aligns inputs */
+  }
+
+  input[type="text"],
+  input[type="email"] {
+    width: 200px;
+    padding: 5px;
+  }
+
+  .gender-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 5px;
+  }
+  .disclaimer {
+    background-color: burlywood;
+    color: black;
+    text-align: center;
+  }
+  .disclaimer p {
+    margin: 30px;
+  }
+</style>
+<body>
+    <div class="navbar">
+     <div class="logo">BILCC</div>
+     <ul>
+      <li><a href="index.html"><i class="fa-solid fa-home"></i>Home</a></li>
+      <li><a href="Officers.html"><i class="fa-solid fa-users"></i>Officers</a></li>
+      <li><a href="Competitions.html"><i class="fa-solid fa-trophy"></i>Competitions</a></li>
+      <li><a href="Gallery.html"><i class="fa-solid fa-image"></i>Gallery</a></li>
+     </ul>
+  </div>
+<div class="tops">
+    <img src="images/cla.svg" alt="">
+    <div class="hs">
+        <h1 >BILCC</h1>
+        <h2>Join us now!</h2>
+    </div>
+    <img src="images/cl.svg" alt="sui">
+</div>
+<form action="https://formspree.io/f/xanpzogb" method="post">
+  <h2>Registration Form</h2>
+
+  <div class="form-group">
+    <label>First Name</label>
+    <input type="text" placeholder="ex. Marc Jason" name="firstname">
+  </div>
+
+  <div class="form-group">
+    <label>Last Name</label>
+    <input type="text" placeholder="ex. Laresma" name="lastname">
+  </div>
+
+  <div class="form-group">
+    <label>Middle Initial</label>
+    <input type="text" placeholder="ex. L." name="middleinitial">
+  </div>
+
+  <div class="form-group">
+    <label>Benemail</label>
+    <input type="email" placeholder="ex. laresma3690@bene.edu" name="benemail">
+  </div>
+
+  <div class="form-group">
+    <label>Grade</label>
+    <input type="text" placeholder="ex. 12" name="grade">
+  </div>
+
+  <div class="form-group">
+    <label>Section</label>
+    <input type="text" placeholder="ex. E - Elijah" name="section">
+  </div>
+
+  <div class="form-group gender-group">
+    <label>Gender</label>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other
+  </div>
+  <button type="submit">Submit</button>
+</form>
+<div class="disclaimer">
+    <h3>Disclaimer</h3>
+    <p>Filling out the registration form will not gurantee that you will be accepted in the club as this is only an unofficial wesbite. However, the creator of the website is a member of the club, and he will tell the club's coaches about your interests in joining.</p>
+</div>
+<footer>
+    <section class="super">
+     <div class="Contact">
+        <h2>Contact (Creator)</h2>
+        <p><i class="fa-solid fa-phone"></i>09544599466</p>
+        <p><i class="fa-regular fa-envelope"></i>laresmamarc@gmail.com</p>
+        <p><i class="fa-regular fa-envelope"></i>laresma3690@bene.edu.ph</p>
+        <p><i class="fa-brands fa-facebook"></i>Jason Laresma</p>
+     </div>
+     <div class="School">
+        <h2>Contact (School)</h2>
+        <p><i class="fa-brands fa-facebook"></i>Benedictine Institute of Learning - Imus Cavite</i></p>
+        <p><i class="fa-solid fa-location-dot"></i>Subdivision, Abad Homes, Imus, Cavite</p>
+     </div>
+     <div class="Officers">
+        <h2>Officers</h2>
+        <p>President:</p>
+        <p><i class="fa-brands fa-facebook"></i>Aaron Cayetano</p>
+        <p>Vice President:</p>
+        <p><i class="fa-brands fa-facebook"></i>Yllmas Respicio</p>
+     </div>
+    </section>
+<p>This website is not officially affiliated with BILCC. It was developed only for educational purposes as a school requirement.</p>
+<p>Created by: Marc Jason L. Laresma, 12E - Elijah (S.Y. 2025-2026)</p>
+</footer>
+</body>
+</html>
